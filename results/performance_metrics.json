@@ -1,0 +1,15 @@
+{
+    "Similarity": {
+        "Traditional_Time": "0.3115s",
+        "AI_Time": "8.0314s",
+        "AI_Score_Example": 80
+    },
+    "Classification": {
+        "Traditional_Time": "0.0010s",
+        "AI_Time": "12.9845s"
+    },
+    "Summarization": {
+        "Traditional_Time": "0.0030s",
+        "AI_Time": "3.2536s"
+    }
+}
